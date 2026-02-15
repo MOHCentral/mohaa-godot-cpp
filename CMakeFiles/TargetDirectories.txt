@@ -1,0 +1,3 @@
+/home/elgan/dev/opm-godot/godot-cpp/CMakeFiles/godot-cpp.dir
+/home/elgan/dev/opm-godot/godot-cpp/CMakeFiles/edit_cache.dir
+/home/elgan/dev/opm-godot/godot-cpp/CMakeFiles/rebuild_cache.dir
