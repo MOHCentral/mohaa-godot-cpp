@@ -10,6 +10,10 @@ src/gen
 
 # Build configuration.
 /custom.py
+/CMakeFiles/
+/CMakeCache.txt
+/Makefile
+/cmake_install.cmake
 
 # Misc
 logs/*
